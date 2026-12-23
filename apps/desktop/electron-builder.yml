@@ -58,7 +58,7 @@ win:
 
 publish:
   - provider: github
-    owner: designmatty
+    owner: mtt-w
     repo: chromashift
 
 nsis:

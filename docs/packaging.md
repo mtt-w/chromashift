@@ -230,7 +230,7 @@ the application and downloaded installer for retry.
 `npm run release:preflight` is part of canonical verification and checks that the
 root package, desktop package, and both lockfile entries agree on a valid version;
 that Electron Builder targets only Windows x64 with the expected artifact pattern;
-and that GitHub update metadata points at `designmatty/chromashift`. With `--tag`,
+and that GitHub update metadata points at `mtt-w/chromashift`. With `--tag`,
 the tag must be exactly `v<version>` and development version `0.0.0` is rejected.
 With `--artifacts`, the installer, block map, and `latest.yml` must agree on
 version, filename, architecture, size, and SHA-512 metadata.

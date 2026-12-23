@@ -3,9 +3,9 @@ import { openExternalLink } from '@main/external-links.js'
 
 it.each([
   ['website', 'https://chromashift.io'],
-  ['releases', 'https://github.com/designmatty/chromashift/releases'],
-  ['repository', 'https://github.com/designmatty/chromashift'],
-  ['license', 'https://github.com/designmatty/chromashift/blob/main/LICENSE']
+  ['releases', 'https://github.com/mtt-w/chromashift/releases'],
+  ['repository', 'https://github.com/mtt-w/chromashift'],
+  ['license', 'https://github.com/mtt-w/chromashift/blob/main/LICENSE']
 ])('opens only the fixed %s URL', async (link, url) => {
   const open = vi.fn(async () => undefined)
   await openExternalLink(link!, open)
@@ -16,8 +16,8 @@ it.each([
   'https://example.com',
   'https://chromashift.io',
   'WEBSITE',
-  'https://github.com/designmatty/chromashift?redirect=evil',
-  'http://github.com/designmatty/chromashift',
+  'https://github.com/mtt-w/chromashift?redirect=evil',
+  'http://github.com/mtt-w/chromashift',
   'file:///C:/Windows',
   'javascript:alert(1)',
   '__proto__',

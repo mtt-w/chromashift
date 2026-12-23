@@ -177,7 +177,7 @@ requireIncludes(
 )
 requireIncludes(builderConfiguration, '- x64', 'Electron Builder architecture list')
 requireIncludes(builderConfiguration, 'provider: github', 'Electron Builder publish metadata')
-requireIncludes(builderConfiguration, 'owner: designmatty', 'Electron Builder repository owner')
+requireIncludes(builderConfiguration, 'owner: mtt-w', 'Electron Builder repository owner')
 requireIncludes(builderConfiguration, 'repo: chromashift', 'Electron Builder repository name')
 
 if (options.tag !== undefined) {

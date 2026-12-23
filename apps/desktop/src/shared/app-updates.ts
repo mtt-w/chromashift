@@ -17,7 +17,7 @@ export const versionSchema = z
 
 export function installerDownloadUrl(
   version: string,
-  repository = 'designmatty/chromashift'
+  repository = 'mtt-w/chromashift'
 ): string {
   versionSchema.parse(version)
   repositoryNameSchema.parse(repository)

@@ -82,7 +82,7 @@ describe('NSIS update installation', () => {
     await h.installer.download(release, () => {})
     expect(fixture.create).toHaveBeenCalledWith(
       expect.objectContaining({
-        url: 'https://github.com/designmatty/chromashift/releases/download/v0.1.0-preview.9/',
+        url: 'https://github.com/mtt-w/chromashift/releases/download/v0.1.0-preview.9/',
         channel: 'latest'
       })
     )

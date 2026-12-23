@@ -11,7 +11,7 @@ Issues and specs for this repo live as GitHub issues. Use the `gh` CLI for all o
 - Add or remove labels: `gh issue edit <number> --add-label "..."` or `--remove-label "..."`
 - Close: `gh issue close <number> --comment "..."`
 
-Run commands inside this checkout so `gh` infers `designmatty/chromashift` from the Git remote.
+Run commands inside this checkout so `gh` infers `mtt-w/chromashift` from the Git remote.
 
 ## Pull requests as a triage surface
 

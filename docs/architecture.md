@@ -271,7 +271,7 @@ user-facing results.
 About exposes `openExternalLink(link)` with only four validated identifiers:
 `website`, `releases`, `repository`, and `license`. Main maps them to fixed HTTPS
 URLs (`https://chromashift.io` and pages under
-`https://github.com/designmatty/chromashift`), sender-checks each request, and uses
+`https://github.com/mtt-w/chromashift`), sender-checks each request, and uses
 `shell.openExternal`. The renderer cannot supply a URL. Window creation and
 unexpected navigation remain denied.
 
@@ -480,7 +480,7 @@ Restoration and resume failures remain visible as Safety blocked in the app pane
 mini panel, and tray status, with the existing retry actions. Background profile
 apply failures that leave display control Active, tray-command failures that do
 not change product state, and tray-refresh failures are log-only, with no separate
-status indicator. Issue [#97](https://github.com/designmatty/chromashift/issues/97)
+status indicator. Issue [#97](https://github.com/mtt-w/chromashift/issues/97)
 tracks their visibility.
 
 Display control has three persisted states: Active, Paused, and Safety blocked.

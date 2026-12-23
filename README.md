@@ -39,7 +39,7 @@ applications, inspect game memory, hook rendering, or install a driver.
 
 ## Install on Windows
 
-Download the x64 setup executable from [GitHub Releases](https://github.com/designmatty/chromashift/releases).
+Download the x64 setup executable from [GitHub Releases](https://github.com/mtt-w/chromashift/releases).
 Current release installers are signed with the verified publisher `MATTHEW WILLIAMS`.
 Microsoft Defender SmartScreen may still warn that a new release is unrecognized
 while its reputation builds. Signing does not guarantee removal of that warning.

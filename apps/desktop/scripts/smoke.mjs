@@ -3259,7 +3259,7 @@ async function runSmoke() {
   await waitForText(debuggerClient, 'Version')
   await waitForExpression(
     debuggerClient,
-    `['https://chromashift.io/', 'https://github.com/designmatty/chromashift/releases', 'https://github.com/designmatty/chromashift', 'https://github.com/designmatty/chromashift/blob/main/LICENSE'].every(url => [...document.querySelectorAll('a')].some(link => link.href === url))`,
+    `['https://chromashift.io/', 'https://github.com/mtt-w/chromashift/releases', 'https://github.com/mtt-w/chromashift', 'https://github.com/mtt-w/chromashift/blob/main/LICENSE'].every(url => [...document.querySelectorAll('a')].some(link => link.href === url))`,
     'About omitted the website or a public repository link.'
   )
   await captureScreenshot(debuggerClient, aboutScreenshotPath)

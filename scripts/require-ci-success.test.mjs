@@ -12,7 +12,7 @@ function harness(responses) {
   return {
     calls,
     options: {
-      repository: 'designmatty/chromashift',
+      repository: 'mtt-w/chromashift',
       sha,
       token: 'token',
       pollMs: 20_000,
@@ -41,7 +41,7 @@ test('waits for a pending or not yet created CI run to pass', async () => {
   const { calls, options } = harness([[], [run('queued')], [run('completed', 'success')]])
   await requireCiSuccess(options)
   assert.equal(calls.length, 3)
-  assert.deepEqual(calls[0], ['designmatty/chromashift', sha, 'token'])
+  assert.deepEqual(calls[0], ['mtt-w/chromashift', sha, 'token'])
 })
 
 test('rejects failed, missing, and unfinished CI', async () => {

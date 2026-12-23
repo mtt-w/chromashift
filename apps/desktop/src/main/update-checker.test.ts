@@ -18,7 +18,7 @@ function harness(
   const fetch = vi.fn<typeof globalThis.fetch>(async () =>
     Response.json({
       schemaVersion: 1,
-      repository: { id: updateRepositoryId, fullName: 'designmatty/chromashift' },
+      repository: { id: updateRepositoryId, fullName: 'mtt-w/chromashift' },
       releases
     })
   )
@@ -88,7 +88,7 @@ describe('manual update checks', () => {
     for (const feed of [
       {
         schemaVersion: 1,
-        repository: { id: 123, fullName: 'designmatty/chromashift' },
+        repository: { id: 123, fullName: 'mtt-w/chromashift' },
         releases: [release('0.1.0-preview.9')]
       },
       {
@@ -98,7 +98,7 @@ describe('manual update checks', () => {
       },
       {
         schemaVersion: 2,
-        repository: { id: updateRepositoryId, fullName: 'designmatty/chromashift' },
+        repository: { id: updateRepositoryId, fullName: 'mtt-w/chromashift' },
         releases: [release('0.1.0-preview.9')]
       }
     ]) {

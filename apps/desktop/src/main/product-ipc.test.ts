@@ -93,7 +93,7 @@ it('opens only a sender-checked, validated fixed link identifier', async () => {
   }
   expect(h.trusted).toHaveBeenCalledTimes(4)
   expect(h.openExternalLink.mock.calls).toEqual([['website'], ['releases'], ['repository'], ['license']])
-  for (const input of [{ link: 'https://example.com' }, { link: 'releases', url: 'https://example.com' }, { url: 'https://github.com/designmatty/chromashift' }, { link: '__proto__' }]) {
+  for (const input of [{ link: 'https://example.com' }, { link: 'releases', url: 'https://example.com' }, { url: 'https://github.com/mtt-w/chromashift' }, { link: '__proto__' }]) {
     expect(await h.invoke(productIpcChannels.openExternalLink, input)).toMatchObject({ ok: false, error: { code: 'INVALID_REQUEST' } })
   }
   expect(h.openExternalLink).toHaveBeenCalledTimes(4)

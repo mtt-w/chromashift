@@ -1,4 +1,4 @@
-const repository = 'designmatty/chromashift'
+const repository = 'mtt-w/chromashift'
 // One page of 100 keeps the newest stable release in view behind many newer
 // previews; GitHub's default page size is 30.
 export const releasesApiUrl = `https://api.github.com/repos/${repository}/releases?per_page=100`
@@ -13,7 +13,7 @@ export interface Installer {
 type JsonObject = Record<string, unknown>
 
 const ignoredAssetPattern = /\.(?:blockmap|ya?ml|sha256|txt)$/i
-const downloadUrlPattern = /^https:\/\/github\.com\/designmatty\/chromashift\/releases\/download\//
+const downloadUrlPrefix = `${releasesPageUrl}/download/`
 const versionPattern = /^\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?$/
 
 function isObject(value: unknown): value is JsonObject {
@@ -44,7 +44,7 @@ function selectInstaller(release: JsonObject): Installer | undefined {
     if (!isObject(asset)) continue
     const { name, browser_download_url: url } = asset
     if (typeof name !== 'string' || typeof url !== 'string') continue
-    if (ignoredAssetPattern.test(name) || !downloadUrlPattern.test(url)) continue
+    if (ignoredAssetPattern.test(name) || !url.startsWith(downloadUrlPrefix)) continue
     usable.push({ filename: name, url })
   }
   const installer =
