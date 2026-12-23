@@ -6,7 +6,7 @@ import {
   selectLatestInstaller
 } from '@/release'
 
-const download = 'https://github.com/designmatty/chromashift/releases/download'
+const download = 'https://github.com/mtt-w/chromashift/releases/download'
 
 function release(
   tag: string,
@@ -163,6 +163,13 @@ describe('selectLatestInstaller', () => {
     ]
 
     expect(selectLatestInstaller(releases)?.filename).toBe('ChromaShift-0.1.0-x64-setup.exe')
+  })
+
+  it('rejects an installer from another owner even when the repository name matches', () => {
+    const asset = release('v1.0.0', '2026-12-01T00:00:00Z', ['ChromaShift-1.0.0-x64-setup.exe'])
+    asset.assets[0]!.browser_download_url =
+      'https://github.com/another-owner/chromashift/releases/download/v1.0.0/ChromaShift-1.0.0-x64-setup.exe'
+    expect(selectLatestInstaller([asset])).toBeUndefined()
   })
 
   it('ignores download URLs outside the ChromaShift repository', () => {

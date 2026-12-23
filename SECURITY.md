@@ -8,7 +8,7 @@ are unsupported.
 ## Reporting a vulnerability
 
 Report a suspected vulnerability through GitHub's
-[private vulnerability reporting](https://github.com/designmatty/chromashift/security/advisories/new).
+[private vulnerability reporting](https://github.com/mtt-w/chromashift/security/advisories/new).
 Do not include sensitive details in a public issue.
 
 Maintaining this project does not come with a response or resolution deadline.

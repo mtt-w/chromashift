@@ -4,7 +4,7 @@ import test from 'node:test'
 import { buildUpdateFeed } from './generate-update-feed.mjs'
 import { installerDownloadUrl, updateRepositoryId } from '../apps/desktop/src/shared/app-updates.ts'
 
-const repository = { id: updateRepositoryId, full_name: 'designmatty/chromashift' }
+const repository = { id: updateRepositoryId, full_name: 'mtt-w/chromashift' }
 function release(version, extra = {}, fullName = repository.full_name) {
   const filename = `ChromaShift-${version}-x64-setup.exe`
   const prefix = new globalThis.URL('.', installerDownloadUrl(version, fullName)).toString()

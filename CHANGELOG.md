@@ -68,7 +68,7 @@ First stable release of ChromaShift for Windows 11.
   now apply while Windows HDR is on, in profiles, previews and overrides. Gamma
   stays SDR-only: it keeps its value and applies when HDR turns off. Verified on
   an integrated Radeon GPU; see the
-  [display research](https://github.com/designmatty/chromashift/blob/v0.1.0-preview.18/docs/display-research.md#amd-hdr-hardware-record-122).
+  [display research](https://github.com/mtt-w/chromashift/blob/v0.1.0-preview.18/docs/display-research.md#amd-hdr-hardware-record-122).
 
 ### Fixed
 
@@ -79,7 +79,7 @@ First stable release of ChromaShift for Windows 11.
   other displays, with the same read-back and exact restore. It stays disabled
   while HDR is on. AMD support is verified on an
   integrated Radeon GPU; see the
-  [display research](https://github.com/designmatty/chromashift/blob/v0.1.0-preview.18/docs/display-research.md#amd-hardware-record-119).
+  [display research](https://github.com/mtt-w/chromashift/blob/v0.1.0-preview.18/docs/display-research.md#amd-hardware-record-119).
 
 ## [0.1.0-preview.17] - 2026-11-20
 
@@ -380,18 +380,18 @@ First stable release of ChromaShift for Windows 11.
 - Restored the complete display baseline when a gamma write or verification is
   rejected, with a clear user-facing failure message and diagnostic color tuple.
 
-[Unreleased]: https://github.com/designmatty/chromashift/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/designmatty/chromashift/compare/v0.1.0-preview.18...v1.0.0
-[0.1.0-preview.18]: https://github.com/designmatty/chromashift/compare/v0.1.0-preview.17...v0.1.0-preview.18
-[0.1.0-preview.17]: https://github.com/designmatty/chromashift/compare/v0.1.0-preview.16...v0.1.0-preview.17
-[0.1.0-preview.16]: https://github.com/designmatty/chromashift/compare/v0.1.0-preview.15...v0.1.0-preview.16
-[0.1.0-preview.15]: https://github.com/designmatty/chromashift/compare/v0.1.0-preview.14...v0.1.0-preview.15
-[0.1.0-preview.14]: https://github.com/designmatty/chromashift/compare/v0.1.0-preview.12...v0.1.0-preview.14
-[0.1.0-preview.12]: https://github.com/designmatty/chromashift/compare/v0.1.0-preview.11...v0.1.0-preview.12
-[0.1.0-preview.11]: https://github.com/designmatty/chromashift/compare/v0.1.0-preview.10...v0.1.0-preview.11
-[0.1.0-preview.10]: https://github.com/designmatty/chromashift/compare/v0.1.0-preview.9...v0.1.0-preview.10
-[0.1.0-preview.9]: https://github.com/designmatty/chromashift/compare/v0.1.0-preview.8...v0.1.0-preview.9
-[0.1.0-preview.8]: https://github.com/designmatty/chromashift/compare/v0.1.0-preview.7...v0.1.0-preview.8
-[0.1.0-preview.7]: https://github.com/designmatty/chromashift/compare/v0.1.0-preview.6...v0.1.0-preview.7
-[0.1.0-preview.6]: https://github.com/designmatty/chromashift/compare/v0.1.0-preview.5...v0.1.0-preview.6
-[0.1.0-preview.5]: https://github.com/designmatty/chromashift/compare/v0.1.0-preview.4...v0.1.0-preview.5
+[Unreleased]: https://github.com/mtt-w/chromashift/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/mtt-w/chromashift/compare/v0.1.0-preview.18...v1.0.0
+[0.1.0-preview.18]: https://github.com/mtt-w/chromashift/compare/v0.1.0-preview.17...v0.1.0-preview.18
+[0.1.0-preview.17]: https://github.com/mtt-w/chromashift/compare/v0.1.0-preview.16...v0.1.0-preview.17
+[0.1.0-preview.16]: https://github.com/mtt-w/chromashift/compare/v0.1.0-preview.15...v0.1.0-preview.16
+[0.1.0-preview.15]: https://github.com/mtt-w/chromashift/compare/v0.1.0-preview.14...v0.1.0-preview.15
+[0.1.0-preview.14]: https://github.com/mtt-w/chromashift/compare/v0.1.0-preview.12...v0.1.0-preview.14
+[0.1.0-preview.12]: https://github.com/mtt-w/chromashift/compare/v0.1.0-preview.11...v0.1.0-preview.12
+[0.1.0-preview.11]: https://github.com/mtt-w/chromashift/compare/v0.1.0-preview.10...v0.1.0-preview.11
+[0.1.0-preview.10]: https://github.com/mtt-w/chromashift/compare/v0.1.0-preview.9...v0.1.0-preview.10
+[0.1.0-preview.9]: https://github.com/mtt-w/chromashift/compare/v0.1.0-preview.8...v0.1.0-preview.9
+[0.1.0-preview.8]: https://github.com/mtt-w/chromashift/compare/v0.1.0-preview.7...v0.1.0-preview.8
+[0.1.0-preview.7]: https://github.com/mtt-w/chromashift/compare/v0.1.0-preview.6...v0.1.0-preview.7
+[0.1.0-preview.6]: https://github.com/mtt-w/chromashift/compare/v0.1.0-preview.5...v0.1.0-preview.6
+[0.1.0-preview.5]: https://github.com/mtt-w/chromashift/compare/v0.1.0-preview.4...v0.1.0-preview.5

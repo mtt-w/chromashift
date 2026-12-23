@@ -13,17 +13,17 @@ const aboutLinks: Array<{ link: ExternalLink; label: string; url: string }> = [
   {
     link: 'releases',
     label: 'Release notes',
-    url: 'https://github.com/designmatty/chromashift/releases'
+    url: 'https://github.com/mtt-w/chromashift/releases'
   },
   {
     link: 'repository',
     label: 'GitHub repository',
-    url: 'https://github.com/designmatty/chromashift'
+    url: 'https://github.com/mtt-w/chromashift'
   },
   {
     link: 'license',
     label: 'License',
-    url: 'https://github.com/designmatty/chromashift/blob/main/LICENSE'
+    url: 'https://github.com/mtt-w/chromashift/blob/main/LICENSE'
   }
 ]
 
