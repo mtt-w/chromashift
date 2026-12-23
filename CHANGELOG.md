@@ -6,6 +6,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-23
+
+### Fixed
+
+- The download buttons on chromashift.io once again link directly to the latest
+  Windows installer after the GitHub account rename.
+- Links in **Settings → About** and the installer’s update metadata now point
+  to [mtt-w/chromashift](https://github.com/mtt-w/chromashift).
+
+### Changed
+
+- Updated Vite to 7.3.8 for the desktop and website builds.
+
 ## [1.0.0] - 2026-12-10
 
 First stable release of ChromaShift for Windows 11.
@@ -380,7 +393,8 @@ First stable release of ChromaShift for Windows 11.
 - Restored the complete display baseline when a gamma write or verification is
   rejected, with a clear user-facing failure message and diagnostic color tuple.
 
-[Unreleased]: https://github.com/mtt-w/chromashift/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/mtt-w/chromashift/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/mtt-w/chromashift/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/mtt-w/chromashift/compare/v0.1.0-preview.18...v1.0.0
 [0.1.0-preview.18]: https://github.com/mtt-w/chromashift/compare/v0.1.0-preview.17...v0.1.0-preview.18
 [0.1.0-preview.17]: https://github.com/mtt-w/chromashift/compare/v0.1.0-preview.16...v0.1.0-preview.17
